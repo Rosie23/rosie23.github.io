@@ -55,7 +55,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     min-height: 100vh;
     text-align: center;
     padding: 20px;
@@ -232,4 +232,17 @@ main {
 
 .page-header-aligned .page-description {
     max-width: none;
+}
+
+/* Start every page title 110px from the top, like .project-page */
+.container > .page-header {
+    padding-top: 90px;
+}
+
+.page-header.page-header-aligned {
+    padding-top: 46px;
+}
+
+.mt-24 > .page-header {
+    padding-top: 14px;
 }

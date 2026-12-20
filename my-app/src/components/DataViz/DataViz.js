@@ -71,8 +71,7 @@ const DataViz = () => {
             <div className="page-header">
                 <h1 className="page-title">DataViz Gallery</h1>
                 <p className="page-description">
-                Here's my collection of data visualizations made for TidyTuesday! 📊.
-                TidyTuesday is a weekly data visualization challenge where R enthusiasts (like me!) showcase their skills and share creative visualizations with the data community.
+                My visualisations for TidyTuesday, a weekly data challenge for the R community 📊
                 </p>
                     </div>
         <div className="gallery-container">
