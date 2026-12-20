@@ -3,8 +3,6 @@ import { Link } from 'react-router-dom';
 import './Blog.css';
 
 const BlogPost = ({ post }) => {
-  console.log("BlogPost received:", post); // Debug log
-
   return (
     <div className="blog-card">
       <div className="blog-image-container">

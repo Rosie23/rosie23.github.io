@@ -7,6 +7,9 @@ export const aboutMeContent = {
       endless hours in tissue culture - it was sweet, sweet data and the pure joy of turning it
       into gorgeous visualizations with ggplot2.`,
   
+      `These days I'm a Senior Data Solutions Engineer at Atorus Research, where I work on OpenVal, a
+      repository of validated R packages. R is my go-to language, but I love picking up new ones.`,
+
       `Now you'll find me here sharing my coding adventures, probably with the same enthusiasm I once had
       for cells that actually grew in culture - except this time, the code actually does what it's supposed
       to... most of the time, anyway! When it doesn't? Well, that's just part of the fun of debugging, right? 😉`

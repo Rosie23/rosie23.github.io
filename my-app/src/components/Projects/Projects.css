@@ -1,0 +1,264 @@
+/* Shared by the project, research and ACAT blog pages */
+.project-page {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 110px 1.25rem 4rem;
+}
+
+.project-lead {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 44rem;
+}
+
+.project-role {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+.project-back,
+.project-text-link {
+  color: var(--dark-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.project-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.2rem 0.75rem;
+  margin-bottom: 0.75rem;
+  border-radius: 999px;
+  background: var(--light-pink);
+  border: 1px solid var(--medium-blue);
+  color: var(--dark-blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1.75rem;
+  margin-top: 2.5rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 1px solid var(--light-blue);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  color: var(--dark-blue);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(45, 51, 107, 0.15);
+}
+
+.project-card-body {
+  padding: 1.5rem;
+}
+
+.project-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.project-card-tagline {
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.project-card-summary {
+  color: var(--grey);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.project-card-more {
+  font-weight: 700;
+}
+
+.project-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--medium-blue), var(--dark-blue));
+}
+
+.project-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.project-visual-contain {
+  background: white;
+  border-bottom: 1px solid var(--light-blue);
+}
+
+.project-visual-contain img {
+  object-fit: contain;
+}
+
+.project-visual i {
+  font-size: 5rem;
+  color: white;
+}
+
+.project-hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.project-hero .project-visual {
+  border-radius: 0.75rem;
+  border: 1px solid var(--light-blue);
+}
+
+@media (min-width: 768px) {
+  .project-hero {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.project-section {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.project-section > :last-child {
+  margin-bottom: 0;
+}
+
+.project-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.project-subheading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.project-link {
+  padding: 0.7rem 1.25rem;
+  border: 2px solid var(--dark-blue);
+  border-radius: 0.5rem;
+  color: var(--dark-blue);
+  font-weight: 700;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.project-link-primary,
+.project-link:hover {
+  background: var(--dark-blue);
+  color: white;
+}
+
+.project-note {
+  color: var(--grey);
+  font-style: italic;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.feature-grid i {
+  font-size: 1.5rem;
+  color: var(--medium-blue);
+  margin-bottom: 0.5rem;
+}
+
+.feature-grid h3 {
+  font-weight: 700;
+}
+
+.feature-grid p {
+  color: var(--grey);
+  line-height: 1.5;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.tech-list li {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--light-pink);
+  border: 1px solid var(--light-blue);
+}
+
+.research-video {
+  width: 100%;
+  max-width: 44rem;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.article-image {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--light-blue);
+}
+
+.giant-photo {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.giant-photo img {
+  width: 100%;
+  max-width: 20rem;
+  border-radius: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .giant-photo {
+    grid-template-columns: 20rem 1fr;
+  }
+}
+
+.home-projects {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+.research-sections {
+  margin-top: 2.5rem;
+}

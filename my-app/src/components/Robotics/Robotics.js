@@ -19,7 +19,7 @@ const Robotics = () => {
               <h3 className="text-xl text-blue-600 mb-4">Automated Immunostaining Machine</h3>
               
               <p className="text-gray-700 mb-6">
-                In collaboration with Africa Cancer Trust, I developed DaiDipper - an affordable, 
+                In collaboration with Africa Cancer Action Trust, I developed DaiDipper - an affordable, 
                 open-source automated immunostaining machine designed to make advanced cancer 
                 diagnostics accessible in resource-limited laboratories worldwide.
               </p>
@@ -105,7 +105,7 @@ const Robotics = () => {
                   rel="noopener noreferrer"
                   className="block w-full text-center px-6 py-3 border-2 border-blue-600 text-blue-600 font-semibold rounded-lg hover:bg-blue-50 transition-colors duration-300"
                 >
-                  View on Africa Cancer Trust
+                  View on Africa Cancer Action Trust
                 </a>
               </div>
             </div>

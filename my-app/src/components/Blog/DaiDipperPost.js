@@ -69,10 +69,10 @@ const DaiDipperPost = () => {
             </div>
             <div className="w-1/2">
               <div className="grid grid-cols-2 gap-4">
-                <img src="/api/placeholder/300/200" alt="DaiDipper 1" className="w-full rounded shadow-lg" />
-                <img src="/api/placeholder/300/200" alt="DaiDipper 2" className="w-full rounded shadow-lg" />
-                <img src="/api/placeholder/300/200" alt="DaiDipper 3" className="w-full rounded shadow-lg" />
-                <img src="/api/placeholder/300/200" alt="DaiDipper 4" className="w-full rounded shadow-lg" />
+                <img src="/img/daidipper/daidipper1.jpeg" alt="DaiDipper build 1" className="w-full rounded shadow-lg" />
+                <img src="/img/daidipper/daidipper2.jpeg" alt="DaiDipper build 2" className="w-full rounded shadow-lg" />
+                <img src="/img/daidipper/daidipper3.jpeg" alt="DaiDipper build 3" className="w-full rounded shadow-lg" />
+                <img src="/img/daidipper/daidipper4.png" alt="DaiDipper build 4" className="w-full rounded shadow-lg" />
               </div>
             </div>
           </div>
@@ -109,7 +109,7 @@ const DaiDipperPost = () => {
             
             <p className="text-gray-700 mt-4">
               For this beta type the total cost is only <strong>£45</strong>. 
-              The case is 3D printed using a model on <strong>Thingiverse</strong>.
+              The case is 3D printed using a model on <a href="https://www.thingiverse.com/thing:2995020" target="_blank" rel="noopener noreferrer" className="underline"><strong>Thingiverse</strong></a>.
             </p>
 
             <button 

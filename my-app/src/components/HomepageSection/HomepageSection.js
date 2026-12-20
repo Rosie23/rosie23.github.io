@@ -10,7 +10,7 @@ const HomepageSection = () => {
             <div className="aspect-w-4 aspect-h-3 relative">
               <img
                 src="/img/ai_me.jpg"
-                alt="Section image"
+                alt="Cartoon version of Rosie"
                 className="w-full h-full object-cover rounded-lg shadow-lg transition-all duration-300 group-hover:blur-sm"
               />
             </div>

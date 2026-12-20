@@ -340,3 +340,10 @@
 .modal-close-button:hover {
     color: #d1d5db;
 }
+
+/* Stack the two-column blog sections on phones */
+@media (max-width: 768px) {
+  .section-content > .w-1\/2 {
+    width: 100%;
+  }
+}

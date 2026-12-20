@@ -1,18 +1,27 @@
 // blogData.js
 export const blogPosts = [
   {
+    id: "acat-website",
+    title: "Building the ACAT Website: AI Did the Hard Work, I Took the Credit",
+    date: "February 11, 2025",
+    excerpt: "How I ditched WordPress and built a charity website in a weekend, with a template, some basic coding knowledge and a lot of help from ChatGPT.",
+    image: "/img/projects/acat-website-2025.jpg",
+    category: "Web Development",
+    slug: "acat-website"
+  },
+  {
     id: "daidipper",
     title: "DaiDipper: Low-Cost Immunostaining Machine",
     date: "February 16, 2025",
-    excerpt: "A collaboration with Africa Cancer Trust to develop an affordable automated immunostaining machine for cancer diagnostics in resource-limited settings.",
-    image: "/daidipper/fuji4.jpg",
+    excerpt: "A collaboration with Africa Cancer Action Trust to develop an affordable automated immunostaining machine for cancer diagnostics in resource-limited settings.",
+    image: "/img/daidipper/fuji4.jpeg",
     category: "Medical Innovation",
     slug: "daidipper",
     content: {
       motivation: {
         title: "Motivation",
         text: [
-          "Cancer incidence and mortality rates in Africa are increasing, in collaboration with Africa Cancer Trust (Registered Charity 1189665) we aimed to build a low-budget immunostaining machine to aid in cancer diagnostics; the DaiDipper.",
+          "Cancer incidence and mortality rates in Africa are increasing, in collaboration with Africa Cancer Action Trust (Registered Charity 1189665) we aimed to build a low-budget immunostaining machine to aid in cancer diagnostics; the DaiDipper.",
           "Automated staining machines have been around for a while however they have a hefty price tag. We hope by making a cheap accessible ease of use automated staining machine we could aid in cancer diagnostics in poorly funded labs."
         ]
       },
