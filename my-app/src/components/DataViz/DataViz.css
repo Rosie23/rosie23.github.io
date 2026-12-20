@@ -3,9 +3,6 @@
     display: grid;
     grid-template-columns: 120px 1fr;
     gap: 20px;
-    padding: 0 50px 50px;
-    max-width: 1400px;
-    margin: 0 auto;
 }
 
 .thumbnail-column {
@@ -212,7 +209,6 @@
 @media (max-width: 1024px) {
     .gallery-container {
         grid-template-columns: 1fr;
-        padding: 20px;
     }
 
     .main-content {

@@ -224,25 +224,6 @@ main {
     }
 }
 
-/* Lines the title up with the edge of the content below it */
-.page-header.page-header-aligned {
-    padding-left: 0;
-    padding-right: 0;
-}
-
-.page-header-aligned .page-description {
-    max-width: none;
-}
-
-/* Start every page title 110px from the top, like .project-page */
-.container > .page-header {
-    padding-top: 90px;
-}
-
-.page-header.page-header-aligned {
-    padding-top: 46px;
-}
-
 .mt-24 > .page-header {
     padding-top: 14px;
 }

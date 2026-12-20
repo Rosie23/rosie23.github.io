@@ -1,10 +1,3 @@
-/* Shared by the project, research and ACAT blog pages */
-.project-page {
-  max-width: 68rem;
-  margin: 0 auto;
-  padding: 110px 1.25rem 4rem;
-}
-
 .project-lead {
   font-size: 1.2rem;
   line-height: 1.6;
@@ -43,7 +36,6 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
   gap: 1.75rem;
-  margin-top: 2.5rem;
 }
 
 .project-card {
@@ -120,7 +112,6 @@
   display: grid;
   gap: 2rem;
   align-items: center;
-  margin-bottom: 2rem;
 }
 
 .project-hero .project-visual {
@@ -132,23 +123,6 @@
   .project-hero {
     grid-template-columns: 1fr 1fr;
   }
-}
-
-.project-section {
-  background: white;
-  border-radius: 0.75rem;
-  padding: 2rem;
-  margin-bottom: 1.5rem;
-}
-
-.project-section > :last-child {
-  margin-bottom: 0;
-}
-
-.project-heading {
-  font-size: 1.5rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
 }
 
 .project-subheading {
@@ -260,14 +234,14 @@
   margin-top: 1rem;
 }
 
-.home-projects {
-  max-width: 68rem;
-  margin: 0 auto;
-  padding: 4rem 1.25rem;
+.home-projects .project-grid {
+  margin-top: 2.5rem;
 }
 
-.research-sections {
-  margin-top: 2.5rem;
+.home-projects {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
 }
 
 /* Click-to-enlarge images */

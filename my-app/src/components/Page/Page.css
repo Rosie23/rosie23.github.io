@@ -1,0 +1,45 @@
+main.page {
+  padding-top: 0;
+}
+
+.page-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.page-wide .page-inner {
+  max-width: 1400px;
+}
+
+@media (min-width: 1025px) {
+  .page-wide .page-inner {
+    padding: 0 50px;
+  }
+}
+
+.page-centered {
+  text-align: center;
+}
+
+.page-top {
+  padding: 110px 0 2.5rem;
+}
+
+.page-intro,
+.page-section .project-lead {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.page-section {
+  padding: 3rem 0;
+}
+
+.page-section:nth-of-type(odd) {
+  background: white;
+}
+
+.page-section .page-inner > :last-child {
+  margin-bottom: 0;
+}

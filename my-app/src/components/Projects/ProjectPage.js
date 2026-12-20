@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { projects } from '../../content/projects';
 import { ProjectVisual } from './ProjectCard';
 import AskBaupDiagram from './AskBaupDiagram';
+import { Page, PageSection } from '../Page/Page';
 import ZoomableImage from './ZoomableImage';
 
 const ProjectPage = () => {
@@ -11,31 +12,32 @@ const ProjectPage = () => {
 
   if (!project) {
     return (
-      <main className="project-page">
-        <h1 className="page-title">Project not found</h1>
-        <Link to="/projects" className="project-link">← All projects</Link>
-      </main>
+      <Page title="Project not found" intro={<Link to="/projects" className="project-back">← All projects</Link>} />
     );
   }
 
   return (
-    <main className="project-page">
-      <Link to="/projects" className="project-back">← All projects</Link>
-      <header className="project-hero">
-        <div>
-          <span className="status-badge">{project.status}</span>
-          <h1 className="page-title">{project.title}</h1>
-          <p className="project-lead">{project.tagline}</p>
-          <p className="project-role">{project.role}</p>
-        </div>
-        {project.slug === 'ask-baup' ? (
-          <div className="project-visual"><AskBaupDiagram /></div>
-        ) : (
-          <ProjectVisual project={project} />
-        )}
-      </header>
-
-      <section className="project-section">
+    <Page
+      header={
+        <>
+          <Link to="/projects" className="project-back">← All projects</Link>
+          <div className="project-hero">
+            <div>
+              <span className="status-badge">{project.status}</span>
+              <h1 className="page-title">{project.title}</h1>
+              <p className="project-lead">{project.tagline}</p>
+              <p className="project-role">{project.role}</p>
+            </div>
+            {project.slug === 'ask-baup' ? (
+              <div className="project-visual"><AskBaupDiagram /></div>
+            ) : (
+              <ProjectVisual project={project} />
+            )}
+          </div>
+        </>
+      }
+    >
+      <PageSection>
         {project.intro.map((text) => <p key={text} className="content-paragraph">{text}</p>)}
         {project.links.length > 0 && (
           <div className="project-links">
@@ -51,18 +53,16 @@ const ProjectPage = () => {
           </div>
         )}
         {project.note && <p className="project-note">{project.note}</p>}
-      </section>
+      </PageSection>
 
       {project.screenshot && (
-        <section className="project-section">
-          <h2 className="project-heading">See it in action</h2>
+        <PageSection title="See it in action">
           <ZoomableImage src={project.image} alt={project.imageAlt} />
-        </section>
+        </PageSection>
       )}
 
       {project.sections.map((section) => (
-        <section key={section.title} className="project-section">
-          <h2 className="project-heading">{section.title}</h2>
+        <PageSection key={section.title} title={section.title}>
           {section.text?.map((text) => <p key={text} className="content-paragraph">{text}</p>)}
           {section.items && (
             <ul className="feature-grid">
@@ -75,16 +75,15 @@ const ProjectPage = () => {
               ))}
             </ul>
           )}
-        </section>
+        </PageSection>
       ))}
 
-      <section className="project-section">
-        <h2 className="project-heading">Built with</h2>
+      <PageSection title="Built with">
         <ul className="tech-list">
           {project.tech.map((name) => <li key={name}>{name}</li>)}
         </ul>
-      </section>
-    </main>
+      </PageSection>
+    </Page>
   );
 };
 

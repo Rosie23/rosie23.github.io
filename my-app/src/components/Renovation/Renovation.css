@@ -1,7 +1,3 @@
-.renovation-section {
-  margin-top: 3rem;
-}
-
 /* Reels: previews, one large video, then its description */
 .reel-gallery {
   --preview-width: 7rem;
@@ -52,10 +48,7 @@
   background: var(--dark-blue);
 }
 
-.reel-text,
 .room-text {
-  background: white;
-  border-radius: 0.75rem;
   padding: 1.5rem;
 }
 

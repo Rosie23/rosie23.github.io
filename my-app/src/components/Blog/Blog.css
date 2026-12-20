@@ -21,7 +21,7 @@
 }
 
 .pink-section {
-  background-color: #FDF4F5;
+  background-color: var(--light-pink);
   width: 100%;
   padding: 2rem 0;
 }
@@ -94,9 +94,6 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 2rem;
-  max-width: 72rem;
-  margin: 0 auto;
-  padding: 0 1rem;
 }
 
 @media (min-width: 768px) {
@@ -182,24 +179,11 @@
 }
 
 /* Categories section */
-.categories-section {
-  margin-top: 4rem;
-  max-width: 72rem;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 0 1rem;
-}
-
-.categories-section h2 {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: var(--dark-blue);
-  margin-bottom: 1.5rem;
-}
 
 .categories-grid {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
 }
 

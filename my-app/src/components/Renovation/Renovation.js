@@ -1,25 +1,22 @@
 import React from 'react';
 import { reels, rentalRooms } from '../../content/renovation';
+import { Page, PageSection } from '../Page/Page';
 import ReelGallery from './ReelGallery';
 import BeforeAfter from './BeforeAfter';
 import '../Projects/Projects.css';
 import './Renovation.css';
 
 const Renovation = () => (
-  <main className="project-page">
-    <h1 className="page-title">DIY & Renovation</h1>
-    <p className="project-lead">
-      Not everything I build is made of code. I've renovated two houses, doing most of the work myself.
-    </p>
-
-    <section className="renovation-section">
-      <h2 className="section-title">My 1950s house</h2>
+  <Page
+    title="DIY & Renovation"
+    intro="Not everything I build is made of code. I've renovated two houses, doing most of the work myself."
+  >
+    <PageSection title="My 1950s house">
       <p className="project-lead">My own home, renovated in a year with help from some of my family.</p>
       <ReelGallery reels={reels} />
-    </section>
+    </PageSection>
 
-    <section className="renovation-section">
-      <h2 className="section-title">A house to rent</h2>
+    <PageSection title="A house to rent">
       <p className="project-lead">
         A full renovation for my company, Taff Properties, to turn a tired house into a home for rent.
         <strong className="photo-hint">
@@ -32,8 +29,8 @@ const Renovation = () => (
           <BeforeAfter key={room.file} room={room} />
         ))}
       </div>
-    </section>
-  </main>
+    </PageSection>
+  </Page>
 );
 
 export default Renovation;

@@ -3,6 +3,7 @@ import { PrismLight as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
 import r from 'react-syntax-highlighter/dist/esm/languages/prism/r';
 import { VISUALIZATIONS } from '../../content/dataviz-code';
+import { Page, PageSection } from '../Page/Page';
 import './DataViz.css';
 
 // Register the R language
@@ -67,14 +68,14 @@ const DataViz = () => {
     }, [isModalOpen]);
 
     return (
-        <div className="container mx-auto">
-            <div className="page-header">
-                <h1 className="page-title">DataViz Gallery</h1>
-                <p className="page-description">
-                My visualisations for TidyTuesday, a weekly data challenge for the R community 📊
-                </p>
-                    </div>
-        <div className="gallery-container">
+        <Page
+            centered
+            wide
+            title="DataViz Gallery"
+            intro="My visualisations for TidyTuesday, a weekly data challenge for the R community 📊"
+        >
+            <PageSection>
+            <div className="gallery-container">
                 <div className="thumbnail-column">
                     {VISUALIZATIONS.map((viz, index) => (
                         <img 
@@ -135,6 +136,7 @@ const DataViz = () => {
                     </div>
                 </div>
             </div>
+            </PageSection>
 
             {/* Image Modal */}
             {isModalOpen && (
@@ -184,7 +186,7 @@ const DataViz = () => {
                     </div>
                 </div>
             )}
-        </div>
+        </Page>
     );
 };
 

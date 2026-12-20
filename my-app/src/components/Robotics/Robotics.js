@@ -1,21 +1,15 @@
 import React from 'react';
+import { Page, PageSection } from '../Page/Page';
 
 const Robotics = () => {
   return (
-    <div className="min-h-screen">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 mt-16">
-        <div className="page-header page-header-aligned">
-          <h1 className="page-title">Robotics & Automation</h1>
-          <p className="page-description">
-            Developing automated solutions to democratize medical technology and improve healthcare accessibility in resource-limited settings.
-          </p>
-        </div>
-        
-        {/* DaiDipper Project */}
-        <div className="bg-white rounded-lg shadow-xl p-8 mb-8">
+    <Page
+      title="Robotics & Automation"
+      intro="Developing automated solutions to democratize medical technology and improve healthcare accessibility in resource-limited settings."
+    >
+      <PageSection title="DaiDipper">
           <div className="grid md:grid-cols-2 gap-8">
             <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">DaiDipper</h2>
               <h3 className="text-xl text-blue-600 mb-4">Automated Immunostaining Machine</h3>
               
               <p className="text-gray-700 mb-6">
@@ -110,18 +104,15 @@ const Robotics = () => {
               </div>
             </div>
           </div>
-        </div>
+      </PageSection>
 
-        {/* Future Projects Placeholder */}
-        <div className="bg-gray-50 rounded-lg p-8">
-          <h3 className="text-2xl font-bold text-gray-900 mb-4">Future Projects</h3>
-          <p className="text-gray-600">
-            Currently exploring new opportunities in laboratory automation, biomedical device development, 
-            and accessible healthcare technology solutions.
-          </p>
-        </div>
-      </div>
-    </div>
+      <PageSection title="Future Projects">
+        <p className="content-paragraph">
+          Currently exploring new opportunities in laboratory automation, biomedical device development,
+          and accessible healthcare technology solutions.
+        </p>
+      </PageSection>
+    </Page>
   );
 };
 
