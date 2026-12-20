@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import ProjectsPage from './components/Projects/ProjectsPage';
 import ProjectPage from './components/Projects/ProjectPage';
+import Renovation from './components/Renovation/Renovation';
 import Research from './components/Research/Research';
 import AcatPost from './components/Blog/AcatPost';
 import Navbar from './components/Navbar/Navbar';
@@ -36,6 +37,7 @@ function App() {
           <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/projects/:slug" element={<ProjectPage />} />
           <Route path="/research" element={<Research />} />
+          <Route path="/renovation" element={<Renovation />} />
           <Route path="/dataviz" element={<DataViz />} />
           <Route path="/shiny" element={<Shiny />} />
           <Route path="/robotics" element={<Robotics />} />

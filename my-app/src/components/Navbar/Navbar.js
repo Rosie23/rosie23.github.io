@@ -19,6 +19,7 @@ const Navbar = () => {
           <Link to="/blog/neuroshiny" className="nav-link">Shiny | </Link>
           <Link to="/robotics" className="nav-link">Robotics | </Link>
           <Link to="/research" className="nav-link">Research | </Link>
+          <Link to="/renovation" className="nav-link">DIY | </Link>
           <Link to="/blog" className="nav-link">Blog</Link>
         </div>
         <button className="mobile-menu" aria-label="Menu" aria-expanded={isMobileMenuOpen} onClick={toggleMenu}>
@@ -31,6 +32,7 @@ const Navbar = () => {
         <Link to="/blog/neuroshiny" className="nav-link">Shiny</Link>
         <Link to="/robotics" className="nav-link">Robotics</Link>
         <Link to="/research" className="nav-link">Research</Link>
+        <Link to="/renovation" className="nav-link">DIY</Link>
         <Link to="/blog" className="nav-link">Blog</Link>
       </div>
     </nav>

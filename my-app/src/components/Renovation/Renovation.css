@@ -1,0 +1,35 @@
+.reel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.reel-card {
+  background: white;
+  border: 1px solid var(--light-blue);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.reel-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background: var(--dark-blue);
+}
+
+.reel-text {
+  padding: 1.25rem;
+}
+
+.reel-text h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.reel-text p {
+  color: var(--grey);
+  line-height: 1.5;
+}

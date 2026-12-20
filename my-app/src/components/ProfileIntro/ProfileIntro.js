@@ -17,6 +17,7 @@ const ProfileIntro = () => {
         <Link to="/blog/neuroshiny" className="btn w-full sm:w-auto">Shiny</Link>
         <Link to="/robotics" className="btn w-full sm:w-auto">Robotics</Link>
         <Link to="/research" className="btn w-full sm:w-auto">Research</Link>
+        <Link to="/renovation" className="btn w-full sm:w-auto">DIY</Link>
         <Link to="/blog" className="btn w-full sm:w-auto">Blog</Link>
       </div>
     </div>
