@@ -262,3 +262,49 @@
 .research-sections {
   margin-top: 2.5rem;
 }
+
+/* Click-to-enlarge images */
+.zoom-button {
+  display: block;
+  width: 100%;
+  cursor: zoom-in;
+}
+
+.zoom-dialog {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 4rem 1rem 1rem;
+  border: 0;
+  background: rgba(20, 24, 56, 0.92);
+  cursor: zoom-out;
+}
+
+.zoom-dialog[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zoom-dialog img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 0.5rem;
+}
+
+.zoom-close {
+  position: absolute;
+  top: 0.9rem;
+  right: 1rem;
+  padding: 0.4rem 1rem;
+  border-radius: 0.5rem;
+  background: white;
+  color: var(--dark-blue);
+  font-weight: 700;
+}
+
+body:has(.zoom-dialog[open]) {
+  overflow: hidden;
+}

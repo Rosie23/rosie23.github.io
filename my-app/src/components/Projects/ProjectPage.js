@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { projects } from '../../content/projects';
 import { ProjectVisual } from './ProjectCard';
+import ZoomableImage from './ZoomableImage';
 
 const ProjectPage = () => {
   const { slug } = useParams();
@@ -50,9 +51,7 @@ const ProjectPage = () => {
       {project.screenshot && (
         <section className="project-section">
           <h2 className="project-heading">See it in action</h2>
-          <a href={project.image} target="_blank" rel="noopener noreferrer" title="Open full size">
-            <img src={project.image} alt={project.imageAlt} className="article-image" />
-          </a>
+          <ZoomableImage src={project.image} alt={project.imageAlt} />
         </section>
       )}
 

@@ -9,10 +9,8 @@ const ProfileIntro = () => {
         I'm a self-employed data scientist with a PhD in Stem Cell Research. I co-founded{' '}
         <a href="https://www.wild-imaging.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
           WILD Imaging
-        </a>, a digital pathology company, manage the website for the{' '}
-        <a href="https://baup.org.uk/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
-          British Association of Urological Pathologists (BAUP)
-        </a>, and volunteer for the cancer charity{' '}
+        </a>, a digital pathology company, manage the website and make tools for the British
+        Association of Urological Pathologists (<Link to="/projects/ask-baup" className="underline underline-offset-4">BAUP</Link>), and volunteer for the cancer charity{' '}
         <a href="https://africacanceraction.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
           ACAT
         </a>.
