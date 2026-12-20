@@ -6,9 +6,9 @@ const ProfileIntro = () => {
     <div className="text-center md:text-left">
       <h1 className="text-3xl font-bold text-[#2D336B]">Hi, I'm Rosie!</h1>
       <p className="mt-4 text-lg leading-relaxed">
-        Data scientist with a PhD in Stem Cell Research, now a Senior Data Solutions Engineer at Atorus Research
-        and co-founder of WILD Imaging.
-        Passionate about coding, R, and exploring new technologies.
+        I'm a self-employed data scientist with a PhD in Stem Cell Research. I co-founded WILD Imaging, a digital
+        pathology company, manage the website for the British Association of Urological Pathologists (BAUP), and
+        volunteer for the cancer charity ACAT.
       </p>
       <div className="mt-6 grid grid-cols-2 gap-4 sm:flex sm:flex-wrap sm:justify-start">
         <Link to="/projects" className="btn w-full sm:w-auto">Projects</Link>
