@@ -2,7 +2,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
   gap: 1.5rem;
-  margin-top: 2.5rem;
+  margin-top: 1.5rem;
 }
 
 .reel-card {
@@ -23,7 +23,7 @@
   padding: 1.25rem;
 }
 
-.reel-text h2 {
+.reel-text h3 {
   font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
@@ -32,4 +32,58 @@
 .reel-text p {
   color: var(--grey);
   line-height: 1.5;
+}
+
+.renovation-section {
+  margin-top: 3rem;
+}
+
+.room {
+  margin-top: 1.5rem;
+}
+
+.room h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.room > p {
+  color: var(--grey);
+  margin: 0.25rem 0 1rem;
+}
+
+.room-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+
+.room-photos figure {
+  position: relative;
+}
+
+.room-photos .article-image {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.room-label {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.room-label-before {
+  background: white;
+  color: var(--dark-blue);
+}
+
+.room-label-after {
+  background: var(--dark-blue);
+  color: white;
 }

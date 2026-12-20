@@ -8,7 +8,7 @@ const ZoomableImage = ({ src, alt }) => {
   return (
     <>
       <button type="button" className="zoom-button" aria-label="Enlarge image" onClick={() => dialog.current.showModal()}>
-        <img src={src} alt={alt} className="article-image" />
+        <img src={src} alt={alt} className="article-image" loading="lazy" />
       </button>
       <dialog ref={dialog} className="zoom-dialog" aria-label={alt} onClick={() => dialog.current.close()}>
         <button type="button" className="zoom-close">
