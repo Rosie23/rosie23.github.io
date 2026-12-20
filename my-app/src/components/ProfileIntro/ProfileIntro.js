@@ -7,13 +7,9 @@ const ProfileIntro = () => {
       <h1 className="text-3xl font-bold text-[#2D336B]">Hi, I'm Rosie!</h1>
       <p className="mt-4 text-lg leading-relaxed">
         I'm a self-employed data scientist with a PhD in Stem Cell Research. I co-founded{' '}
-        <a href="https://www.wild-imaging.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
-          WILD Imaging
-        </a>, a digital pathology company, manage the website and make tools for the British
+        <Link to="/projects/wild-imaging" className="underline underline-offset-4">WILD Imaging</Link>, a digital pathology company, manage the website and make tools for the British
         Association of Urological Pathologists (<Link to="/projects/ask-baup" className="underline underline-offset-4">BAUP</Link>), and volunteer for the cancer charity{' '}
-        <a href="https://africacanceraction.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
-          ACAT
-        </a>.
+        <Link to="/projects/acat-website" className="underline underline-offset-4">ACAT</Link>.
       </p>
       <div className="mt-6 grid grid-cols-2 gap-4 sm:flex sm:flex-wrap sm:justify-start">
         <Link to="/projects" className="btn w-full sm:w-auto">Projects</Link>
