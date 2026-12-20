@@ -40,7 +40,9 @@ export const projects = [
     tagline: 'A chatbot for pathology webinars',
     role: 'Designer and developer',
     status: 'Work in progress',
-    icon: 'fa-comments',
+    image: '/img/projects/ask-baup.jpg',
+    imageAlt: 'askBAUP answering a question, with cited webinar links next to the video player',
+    screenshot: true,
     summary:
       'Ask a pathology question and get a short, cited answer from recorded webinars, with the video ready to play at the right moment.',
     intro: [

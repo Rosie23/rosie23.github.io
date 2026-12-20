@@ -47,6 +47,15 @@ const ProjectPage = () => {
         {project.note && <p className="project-note">{project.note}</p>}
       </section>
 
+      {project.screenshot && (
+        <section className="project-section">
+          <h2 className="project-heading">See it in action</h2>
+          <a href={project.image} target="_blank" rel="noopener noreferrer" title="Open full size">
+            <img src={project.image} alt={project.imageAlt} className="article-image" />
+          </a>
+        </section>
+      )}
+
       {project.sections.map((section) => (
         <section key={section.title} className="project-section">
           <h2 className="project-heading">{section.title}</h2>
