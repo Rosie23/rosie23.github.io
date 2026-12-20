@@ -47,7 +47,7 @@ body {
     color: var(--dark-blue);
     font-size: 1rem;
     margin-bottom: 60px;
-    max-width: 800px; /* Adjust this value to control width */
+    max-width: 68rem; /* Matches the width of the page content */
     justify-content: center;
 }
 
@@ -222,4 +222,14 @@ main {
         font-size: 2rem;
         overflow-wrap: break-word;
     }
+}
+
+/* Lines the title up with the edge of the content below it */
+.page-header.page-header-aligned {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.page-header-aligned .page-description {
+    max-width: none;
 }

@@ -3,8 +3,8 @@ import React from 'react';
 const Robotics = () => {
   return (
     <div className="min-h-screen">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 mt-16">
-        <div className="page-header">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 mt-16">
+        <div className="page-header page-header-aligned">
           <h1 className="page-title">Robotics & Automation</h1>
           <p className="page-description">
             Developing automated solutions to democratize medical technology and improve healthcare accessibility in resource-limited settings.

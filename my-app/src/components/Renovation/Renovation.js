@@ -21,8 +21,8 @@ const Renovation = () => (
     <section className="renovation-section">
       <h2 className="section-title">A house to rent</h2>
       <p className="project-lead">
-        A full renovation for my company, Taff Properties, to turn a tired house into a home for rent.{' '}
-        <strong>
+        A full renovation for my company, Taff Properties, to turn a tired house into a home for rent.
+        <strong className="photo-hint">
           <span className="hint-hover">Hover over</span>
           <span className="hint-tap">Tap</span> a photo to see the after.
         </strong>
