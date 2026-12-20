@@ -3,9 +3,9 @@ export const aboutMeContent = {
     mainText: [
       `Hi, I'm Rosie and I'm a recovering academic. I spent 8 years in the trenches of
       laboratory research, battling with cells that had minds of their own. After countless
-      of failed experiments, I discovered my true love wasn't the pipetting or the
-      endless hours in tissue culture - it was sweet, sweet data and the pure joy of turning it
-      into gorgeous visualizations with ggplot2.`,
+      failed experiments, I discovered my true love wasn't the pipetting or the endless hours in
+      tissue culture - it was building things with data (when I eventually had some!): taking a messy
+      pile of results, finding the story in it, and making a tool that saves someone else the headache.`,
   
       `I used to be a Senior Data Solutions Engineer at Atorus Research. These days I work for myself, mostly
       where data science meets pathology: modelling tissue images at WILD Imaging, building a webinar chatbot
