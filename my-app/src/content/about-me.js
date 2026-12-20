@@ -10,10 +10,6 @@ export const aboutMeContent = {
       `I used to be a Senior Data Solutions Engineer at Atorus Research. These days I work for myself, mostly
       where data science meets pathology: modelling tissue images at WILD Imaging, building a webinar chatbot
       for BAUP, and making a daily learning tool for trainee pathologists. R is still my go-to language, but
-      I love picking up new ones.`,
-
-      `Now you'll find me here sharing my coding adventures, probably with the same enthusiasm I once had
-      for cells that actually grew in culture - except this time, the code actually does what it's supposed
-      to... most of the time, anyway! When it doesn't? Well, that's just part of the fun of debugging, right? 😉`
+      I love picking up new ones.`
     ],
   };
