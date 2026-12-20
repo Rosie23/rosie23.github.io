@@ -6,8 +6,10 @@ const ProfileIntro = () => {
     <div className="text-center md:text-left">
       <h1 className="text-3xl font-bold text-[#2D336B]">Hi, I'm Rosie!</h1>
       <p className="mt-4 text-lg leading-relaxed">
-        I'm a self-employed data scientist with a PhD in Stem Cell Research. I co-founded WILD Imaging, a digital
-        pathology company, manage the website for the{' '}
+        I'm a self-employed data scientist with a PhD in Stem Cell Research. I co-founded{' '}
+        <a href="https://www.wild-imaging.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+          WILD Imaging
+        </a>, a digital pathology company, manage the website for the{' '}
         <a href="https://baup.org.uk/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
           British Association of Urological Pathologists (BAUP)
         </a>, and volunteer for the cancer charity{' '}
