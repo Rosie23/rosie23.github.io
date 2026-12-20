@@ -1,89 +1,148 @@
-.reel-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-  gap: 1.5rem;
-  margin-top: 1.5rem;
-}
-
-.reel-card {
-  background: white;
-  border: 1px solid var(--light-blue);
-  border-radius: 0.75rem;
-  overflow: hidden;
-}
-
-.reel-card video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 9 / 16;
-  background: var(--dark-blue);
-}
-
-.reel-text {
-  padding: 1.25rem;
-}
-
-.reel-text h3 {
-  font-size: 1.2rem;
-  font-weight: 700;
-  margin-bottom: 0.5rem;
-}
-
-.reel-text p {
-  color: var(--grey);
-  line-height: 1.5;
-}
-
 .renovation-section {
   margin-top: 3rem;
 }
 
-.room {
+/* Reels: previews, one large video, then its description */
+.reel-gallery {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 27rem) 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  align-items: start;
+}
+
+.reel-previews {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.reel-preview {
+  aspect-ratio: 3 / 4;
+  border: 3px solid transparent;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.reel-preview:hover {
+  transform: scale(1.05);
+}
+
+.reel-preview.selected {
+  border-color: var(--medium-blue);
+}
+
+.reel-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.reel-gallery video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 1rem;
+  background: var(--dark-blue);
+}
+
+.reel-text,
+.room-text {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+.reel-text h3,
+.room-text h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.reel-text p,
+.room-text p {
+  color: var(--grey);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .reel-gallery {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .reel-previews {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Before and after photos */
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  gap: 1.5rem;
   margin-top: 1.5rem;
 }
 
-.room h3 {
-  font-size: 1.3rem;
-  font-weight: 700;
+.room {
+  background: white;
+  border-radius: 0.75rem;
+  overflow: hidden;
 }
 
-.room > p {
-  color: var(--grey);
-  margin: 0.25rem 0 1rem;
-}
-
-.room-photos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-  gap: 1rem;
-}
-
-.room-photos figure {
+.room-photo {
   position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
 }
 
-.room-photos .article-image {
-  aspect-ratio: 3 / 2;
+.room-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+}
+
+.room-photo .room-after {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.room-photo.show-after .room-after {
+  opacity: 1;
 }
 
 .room-label {
   position: absolute;
   top: 0.75rem;
   left: 0.75rem;
-  padding: 0.2rem 0.8rem;
+  padding: 0.25rem 0.9rem;
   border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 700;
-  pointer-events: none;
-}
-
-.room-label-before {
   background: white;
   color: var(--dark-blue);
+  font-size: 0.9rem;
+  font-weight: 700;
 }
 
-.room-label-after {
+.show-after .room-label {
   background: var(--dark-blue);
   color: white;
+}
+
+.hint-tap {
+  display: none;
+}
+
+@media (hover: none) {
+  .hint-hover {
+    display: none;
+  }
+
+  .hint-tap {
+    display: inline;
+  }
 }
