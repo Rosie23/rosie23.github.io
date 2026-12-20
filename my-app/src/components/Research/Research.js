@@ -1,6 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { publications, scholarProfile } from '../../content/publications';
 import '../Projects/Projects.css';
+
+const ME = 'Rosie Griffiths';
 
 const Research = () => (
   <main className="project-page">
@@ -45,9 +48,25 @@ const Research = () => (
         </p>
       </section>
 
-      <section className="project-section giant-photo">
-        <img src="/img/research/me-giant.jpg" alt="Rosie peering over a small bronze model of a city, looking like a giant" />
-        <p className="content-paragraph">No, I'm not actually a giant… or am I?</p>
+      <section className="project-section">
+        <h2 className="project-heading">Publications</h2>
+        <ol className="publication-list">
+          {publications.map((paper) => (
+            <li key={paper.title}>
+              <span className="publication-year">{paper.year}</span>
+              <div>
+                <a className="project-text-link" href={paper.href} target="_blank" rel="noopener noreferrer">{paper.title}</a>
+                <p>
+                  {paper.authors.split(ME)[0]}<strong>{ME}</strong>{paper.authors.split(ME)[1]}
+                </p>
+                <p><em>{paper.venue}</em>, {paper.details}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <a href={scholarProfile} target="_blank" rel="noopener noreferrer" className="project-link publication-scholar">
+          View on Google Scholar
+        </a>
       </section>
     </div>
   </main>

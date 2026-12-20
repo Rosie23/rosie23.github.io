@@ -235,22 +235,30 @@
   border: 1px solid var(--light-blue);
 }
 
-.giant-photo {
+.publication-list li {
   display: grid;
-  gap: 1.5rem;
-  align-items: center;
+  grid-template-columns: 4rem 1fr;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--light-blue);
+  line-height: 1.5;
 }
 
-.giant-photo img {
-  width: 100%;
-  max-width: 20rem;
-  border-radius: 0.75rem;
+.publication-list a {
+  font-weight: 700;
 }
 
-@media (min-width: 768px) {
-  .giant-photo {
-    grid-template-columns: 20rem 1fr;
-  }
+.publication-list p {
+  color: var(--grey);
+  margin-top: 0.25rem;
+}
+
+.publication-year {
+  font-weight: 700;
+}
+
+.publication-scholar {
+  display: inline-block;
+  margin-top: 1rem;
 }
 
 .home-projects {
