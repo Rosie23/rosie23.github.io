@@ -138,6 +138,7 @@ export const projects = [
     tech: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
     links: [
       { label: 'Visit the ACAT website', href: 'https://africacanceraction.org/' },
+      { label: 'Shop for ACAT on Vinted', href: 'https://www.vinted.co.uk/member/3227774993-africacanceraction' },
       { label: 'Read the blog post', to: '/blog/acat-website' },
       { label: 'See the DaiDipper', to: '/blog/daidipper' },
     ],
