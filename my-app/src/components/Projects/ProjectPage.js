@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { projects } from '../../content/projects';
 import { ProjectVisual } from './ProjectCard';
+import AskBaupDiagram from './AskBaupDiagram';
 import ZoomableImage from './ZoomableImage';
 
 const ProjectPage = () => {
@@ -27,7 +28,11 @@ const ProjectPage = () => {
           <p className="project-lead">{project.tagline}</p>
           <p className="project-role">{project.role}</p>
         </div>
-        <ProjectVisual project={project} />
+        {project.slug === 'ask-baup' ? (
+          <div className="project-visual"><AskBaupDiagram /></div>
+        ) : (
+          <ProjectVisual project={project} />
+        )}
       </header>
 
       <section className="project-section">
